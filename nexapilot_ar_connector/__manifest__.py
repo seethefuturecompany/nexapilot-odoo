@@ -5,6 +5,8 @@
     "category": "Accounting/Accounting",
     "author": "NexaPilot",
     "website": "https://nexapilot.xyz",
+    "support": "omer@nexapilot.xyz",
+    "live_test_url": "https://nexapilot.xyz/demo",
     "license": "LGPL-3",
     "price": 0.00,
     "currency": "EUR",
