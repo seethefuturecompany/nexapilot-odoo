@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_nexapilot" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.nexapilot</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="account.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//app[@name='account']" position="inside">
+                <block title="NexaPilot Automated Invoice Reminders (Email, WhatsApp &amp; SMS)" name="nexapilot_ar_setting_container">
+                    <setting string="NexaPilot API Key" help="Generate a scoped API key in NexaPilot Settings -> Developers (https://nexapilot.xyz/developers).">
+                        <field name="nexapilot_api_key" password="True"/>
+                    </setting>
+                    <setting string="NexaPilot API Base URL" help="Default: https://hynulduftdkfukmviljj.supabase.co/functions/v1/api">
+                        <field name="nexapilot_api_base"/>
+                    </setting>
+                    <setting string="Auto-sync Overdue Invoices Daily" help="Push overdue invoices and reconcile paid Odoo invoices automatically so reminders stop immediately when settled.">
+                        <field name="nexapilot_auto_sync"/>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

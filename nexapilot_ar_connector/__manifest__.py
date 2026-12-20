@@ -1,0 +1,21 @@
+{
+    "name": "NexaPilot Automated Invoice Reminders (Email, WhatsApp & SMS)",
+    "summary": "Sync overdue Odoo customer invoices to NexaPilot for automated Email, WhatsApp & SMS reminders, payment-promise tracking, and instant auto-stop when paid.",
+    "version": "18.0.1.0.0",
+    "category": "Accounting/Accounting",
+    "author": "NexaPilot",
+    "website": "https://nexapilot.xyz",
+    "license": "LGPL-3",
+    "price": 0.00,
+    "currency": "EUR",
+    "depends": ["account"],
+    "data": [
+        "data/ir_cron_data.xml",
+        "views/res_config_settings_views.xml",
+        "views/account_move_views.xml",
+    ],
+    "images": ["static/description/icon.png"],
+    "installable": True,
+    "application": False,
+    "auto_install": False,
+}

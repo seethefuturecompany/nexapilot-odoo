@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_move_form_nexapilot" model="ir.ui.view">
+        <field name="name">account.move.form.inherit.nexapilot</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button
+                    name="action_sync_to_nexapilot"
+                    string="Sync to NexaPilot"
+                    type="object"
+                    class="btn-secondary"
+                    invisible="move_type != 'out_invoice' or state != 'posted'"
+                />
+            </xpath>
+            <xpath expr="//sheet//group" position="inside">
+                <group string="NexaPilot AR Sync" invisible="move_type != 'out_invoice'">
+                    <field name="nexapilot_invoice_id"/>
+                    <field name="nexapilot_synced_at"/>
+                    <field name="nexapilot_paid_synced"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>
