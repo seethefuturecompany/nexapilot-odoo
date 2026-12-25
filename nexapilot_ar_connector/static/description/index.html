@@ -1,20 +1,124 @@
-<section class="oe_container">
-    <div class="oe_row oe_spaced">
-        <h2 class="oe_slogan">NexaPilot Automated Invoice Reminders (Email, WhatsApp &amp; SMS)</h2>
-        <h3 class="oe_slogan">Recover overdue Odoo B2B invoices automatically with WhatsApp, Email &amp; AI payment-promise tracking.</h3>
-        <div class="oe_span12">
-            <p class="oe_mt32">
-                Connect Odoo Accounting to <strong>NexaPilot</strong> to sync overdue customer invoices, send polite Email, WhatsApp Business Cloud API, and SMS reminders with a human approval queue, track customer payment promises and partial payments, and automatically stop reminders the moment an invoice is settled in Odoo.
+<section class="oe_container py-4">
+    <div class="row align-items-center">
+        <div class="col-12 text-center">
+            <h1 class="display-5 fw-bold" style="color: #0f172a;">
+                NexaPilot Automated Invoice Reminders (Email, WhatsApp &amp; SMS)
+            </h1>
+            <p class="lead mt-3 mx-auto" style="max-width: 760px; color: #475569;">
+                Automatically sync overdue Odoo customer invoices, partial payments, and customer payment promises
+                with NexaPilot for polite multi-channel collections and reliability-weighted CFO cash-flow forecasting.
             </p>
-            <ul>
-                <li><strong>One-click or daily automatic sync</strong> of posted overdue customer invoices and contacts</li>
-                <li><strong>Instant payment reconciliation</strong> — settled Odoo invoices stop active reminders automatically</li>
-                <li><strong>Multi-currency support</strong> across 17 ISO currencies (USD, EUR, GBP, TRY, INR, AED, AUD, CAD, etc.)</li>
-                <li><strong>White-label &amp; multi-client ready</strong> for Odoo implementation partners and accounting firms</li>
-            </ul>
-            <p>
-                Try the no-signup interactive demo at <a href="https://nexapilot.xyz/demo">nexapilot.xyz/demo</a> or learn about white-label agency licenses at <a href="https://nexapilot.xyz/white-label">nexapilot.xyz/white-label</a>.
-            </p>
+            <div class="mt-4">
+                <img src="banner.png" alt="NexaPilot Odoo AR Connector Banner" class="img-fluid rounded shadow-sm" style="max-width: 720px;"/>
+            </div>
         </div>
     </div>
+</section>
+
+<section class="oe_container py-4" style="background-color: #f8fafc; border-radius: 12px;">
+    <div class="row px-4">
+        <div class="col-12 mb-3">
+            <h2 class="h3 fw-bold" style="color: #0f172a;">Key Capabilities</h2>
+        </div>
+        <div class="col-md-6 mb-4">
+            <div class="p-3 bg-white rounded border h-100">
+                <h3 class="h5 fw-bold">1. One-Click &amp; Scheduled Invoice Sync</h3>
+                <p class="text-muted mb-0">
+                    Push open and overdue posted customer invoices (USD, EUR, GBP, TRY, INR, AED, SGD, and 10+ currencies)
+                    from Odoo directly into NexaPilot with automatic customer &amp; invoice deduplication.
+                </p>
+            </div>
+        </div>
+        <div class="col-md-6 mb-4">
+            <div class="p-3 bg-white rounded border h-100">
+                <h3 class="h5 fw-bold">2. Delta-Only Payment Reconciliation</h3>
+                <p class="text-muted mb-0">
+                    When partial or full payments are reconciled in Odoo, only the newly paid delta is posted to NexaPilot
+                    so automated reminders stop immediately without double-counting.
+                </p>
+            </div>
+        </div>
+        <div class="col-md-6 mb-4">
+            <div class="p-3 bg-white rounded border h-100">
+                <h3 class="h5 fw-bold">3. Two-Way Payment Promise Visibility</h3>
+                <p class="text-muted mb-0">
+                    Customer payment promises captured in NexaPilot (via AI reply parsing or the customer portal)
+                    sync back onto Odoo invoices with Promised Date, Promised Amount, Status, and chatter updates.
+                </p>
+            </div>
+        </div>
+        <div class="col-md-6 mb-4">
+            <div class="p-3 bg-white rounded border h-100">
+                <h3 class="h5 fw-bold">4. Zero External Dependencies</h3>
+                <p class="text-muted mb-0">
+                    Pure Python standard library (<code>urllib.request</code>), open-source LGPL-3 license,
+                    supports both Odoo 17.0 and Odoo 18.0 Community &amp; Enterprise editions.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container py-4">
+    <div class="row">
+        <div class="col-12 mb-3">
+            <h2 class="h3 fw-bold" style="color: #0f172a;">Quick Setup (3 Minutes)</h2>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="p-3 border rounded h-100">
+                <span class="badge bg-primary mb-2">Step 1</span>
+                <h4 class="h6 fw-bold">Install the Module</h4>
+                <p class="text-muted small mb-0">
+                    Install <code>nexapilot_ar_connector</code> in Odoo Accounting. No external pip packages required.
+                </p>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="p-3 border rounded h-100">
+                <span class="badge bg-primary mb-2">Step 2</span>
+                <h4 class="h6 fw-bold">Add Your API Key</h4>
+                <p class="text-muted small mb-0">
+                    Open <strong>Accounting &rarr; Configuration &rarr; Settings &rarr; NexaPilot</strong>,
+                    paste your <code>np_live_...</code> key from NexaPilot, and click <strong>Test Connection</strong>.
+                </p>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="p-3 border rounded h-100">
+                <span class="badge bg-primary mb-2">Step 3</span>
+                <h4 class="h6 fw-bold">Sync &amp; Automate</h4>
+                <p class="text-muted small mb-0">
+                    Click <strong>Sync Open Invoices Now</strong>, bulk-sync from the invoice list via
+                    <strong>Action &rarr; Sync to NexaPilot AR</strong>, or enable daily auto-sync.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container py-4">
+    <div class="row">
+        <div class="col-12 mb-3">
+            <h2 class="h3 fw-bold" style="color: #0f172a;">NexaPilot AR Workspace &amp; CFO Forecast</h2>
+        </div>
+        <div class="col-md-6 mb-4 text-center">
+            <img src="screenshot_overview.png" alt="NexaPilot AR Overview" class="img-fluid rounded border shadow-sm"/>
+            <p class="text-muted small mt-2">Overdue queue, payment promises, and multi-channel follow-ups</p>
+        </div>
+        <div class="col-md-6 mb-4 text-center">
+            <img src="screenshot_analytics.png" alt="NexaPilot CFO Forecast" class="img-fluid rounded border shadow-sm"/>
+            <p class="text-muted small mt-2">Reliability-weighted cash forecast &amp; customer promise slip tracking</p>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container py-4 text-center border-top">
+    <h3 class="h5 fw-bold" style="color: #0f172a;">Support &amp; Live Demo</h3>
+    <p class="text-muted mb-1">
+        Live Demo: <strong>https://nexapilot.xyz/demo</strong> &middot;
+        Odoo Guide: <strong>https://nexapilot.xyz/integrations/odoo</strong>
+    </p>
+    <p class="text-muted mb-0">
+        Support: <strong>omer@nexapilot.xyz</strong>
+    </p>
 </section>
